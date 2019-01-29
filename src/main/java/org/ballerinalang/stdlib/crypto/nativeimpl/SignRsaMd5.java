@@ -38,20 +38,7 @@ import java.security.PrivateKey;
  *
  * @since 0.991.0
  */
-@BallerinaFunction(
-        orgName = "ballerina", packageName = "crypto",
-        functionName = "signRsaMd5",
-        args = {
-                @Argument(name = "input", type = TypeKind.ARRAY, elementType = TypeKind.BYTE),
-                @Argument(name = "privateKey", type = TypeKind.RECORD, structType = "PrivateKey",
-                        structPackage = "ballerina/crypto")
-        },
-        returnType = {
-                @ReturnType(type = TypeKind.ARRAY, elementType = TypeKind.BYTE),
-                @ReturnType(type = TypeKind.RECORD, structType = Constants.CRYPTO_ERROR,
-                        structPackage = Constants.CRYPTO_PACKAGE)
-        },
-        isPublic = true)
+@BallerinaFunction(orgName = "ballerina", packageName = "crypto", functionName = "signRsaMd5", isPublic = true)
 public class SignRsaMd5 extends BlockingNativeCallableUnit {
 
     @Override
